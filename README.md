@@ -1,6 +1,6 @@
 # Orka Images
 
-OCI-compatible macOS VM images for use with [Orka](https://docs.macstadium.com) and [Orka Desktop](https://github.com/macstadium/orka-desktop).
+OCI-compatible macOS VM images for use with [Orka](https://docs.macstadium.com).
 
 ### Using with the Orka CLI
 
@@ -22,17 +22,9 @@ spec:
   image: ghcr.io/macstadium/orka-images/tahoe:latest
 ```
 
-### Using with Orka Desktop
-
-In Orka Desktop, click **Create New VM**, select **Pull from Image**, and enter an OCI image name:
-
-```
-ghcr.io/macstadium/orka-images/tahoe:latest
-```
-
 ### VM setup from IPSW script
 
-To set up a VM from an IPSW file using Orka Desktop, see the [setup.sh script](./setup/README.md).
+To set up a VM from an IPSW file, see the [setup.sh script](./setup/README.md).
 
 ---
 
@@ -53,13 +45,6 @@ orka vm deploy --image ghcr.io/macstadium/orka-images/golden-gate:latest --memor
 ```
 
 On Orka 3.6, the CLI is `orka3`: run the same command with `orka3` instead of `orka`.
-
-#### Deploy with Orka Desktop
-
-1. Click **+ Create New VM**
-2. Select **Pull from OCI registry**
-3. Name the VM and set parameters (CPUs, memory of at least 4 GB, disk size)
-4. In the **OCI Image Name** field, enter: `ghcr.io/macstadium/orka-images/golden-gate:latest`
 
 ---
 
@@ -83,13 +68,6 @@ orka3 vm deploy --image ghcr.io/macstadium/orka-images/tahoe:latest
 ```
 
 To deploy a specific version, use a version-specific tag. Browse releases on [Orka Hub](https://orkahub.com/) or see [all tags on GHCR](https://github.com/macstadium/orka-images/pkgs/container/orka-images%2Ftahoe).
-
-#### Deploy with Orka Desktop
-
-1. Click **+ Create New VM**
-2. Select **Pull from OCI registry**
-3. Name the VM and set parameters (CPUs, memory, disk size)
-4. In the **OCI Image Name** field, enter: `ghcr.io/macstadium/orka-images/tahoe:latest`
 
 ---
 
