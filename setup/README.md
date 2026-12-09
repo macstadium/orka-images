@@ -1,10 +1,13 @@
 # Orka VM Setup Script Usage
 
+> [!IMPORTANT]
+> **Orka Desktop is end of life.** The VM-creation steps below use the Orka Desktop GUI. For new work, create and prepare your VM with [Orka Engine](https://docs.macstadium.com/orka/orka-engine/orka-engine-30), the supported tool for building and testing images locally. The in-VM setup script in this guide still applies once you have a running VM with SSH access.
+
 ## This script automates a portion of the configuration and setup of macOS Orka VMs for optimal performance. It installs required tools, preparing the VM for use with Orka
 
 ### System requirements
 
-- Orka Desktop [v3.1.0](https://github.com/macstadium/orka-desktop/releases/tag/3.1.0)
+- Orka Engine to create the VM (Orka Desktop [v3.1.0](https://github.com/macstadium/orka-desktop/releases/tag/3.1.0) is end of life)
 - macOS IPSW file (Tahoe, Sequoia, or Sonoma)
 - Internet connection for downloading packages
 - Terminal access (via SSH, Screen Sharing, or direct console)
